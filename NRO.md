@@ -1,4 +1,3 @@
-#NRO
 
 ### List Nros
 For get all Nros:
